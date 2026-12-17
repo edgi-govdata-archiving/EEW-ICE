@@ -1,0 +1,21 @@
+﻿detention_facility_code,name,address,city,state_abbreviation,latitude,longitude,estimated_capacity,operator_contractor,budget,warehouse_status,expansion
+FDCHHI,FDC Honolulu,"351 Elliot St, Honolulu, Hawaii",Honolulu,HI,21.33402239,-157.927916,29,SK2 Rudiarius LLC,"$93,570,000.00",,1
+KNSPCFL,Krome North Service Processing Center ,"18201 SW 12th Street, Miami, Florida",Miami,FL,25.7544733,-80.48909285,611,GardaWorld Federal Services,"$1,200,000,000.00",,1
+NSGBC,Naval Station Guantanamo Bay,"WV72+W3, Boquerón, Cuba",Boquerón,Cuba,19.91494362,-75.14979105,544,SK2 Rudiarius LLC,"$93,570,000.00",,1
+PISPCTX,Port Isabel Service Processing Center,"27991 Buena Vista Blvd, Los Fresnos, Texas",Los Fresnos,TX,26.15701342,-97.35057426,1274,Burrow Global JV,"$21,430,000.00",,1
+ECDFCA,El Centro Detention Facility,"22844 Virginia Blvd, El Centro, California",El Centro,CA,32.76622452,-115.5541837,514,Rudiarius Holdings,"$1,200,000,000.00",,1
+BPCIL,Broadview Processing Center,"1930 Beach Street, Broadview, Illinois",Broadview,IL,41.86832975,-87.86598142,236,SK2 Rudiarius LLC,"$93,570,000.00",,1
+OFDCLA,Oakdale Federal Detention Center,"2105 East Whately Road, Oakdale, Louisiana,",Oakdale,LA,30.83265855,-92.63694089,559,SK2 Rudiarius LLC,"$93,570,000.00",,1
+FSPCAZ,Florence Service Processing Center,"3250 N Pinal Parkway, Florence, Arizona",Florence,AZ,33.06398039,-111.3794392,392,GardaWorld Federal Services,"$1,200,000,000.00",,1
+EPSPCTX,El Paso Service Processing Center,"8915 Montana Avenue, El Paso, Texas",El Paso,TX,31.79441407,-106.3675642,850,"Rapid Deployment, Inc","$1,200,000,000.00",,1
+BSPCNY,Buffalo Service Processing Center,"4250 Federal Dr, Batavia, New York",Batavia,NY,43.02030979,-78.20243612,650,"Rapid Deployment, Inc","$1,500,000,000.00",,1
+FHLMD,FRIND-Hopewell LLC,"16220 Wright Road, Williamsport, Maryland",Williamsport, MD,39.61871528,-77.80737219,,KVG LLC,"$215,500,000.00",PAUSED,1
+EPLTX,EL PASO LOGISTICS II LLC,"1465-1485 Eastwind Ave, Socorro, Texas",Socorro, TX,31.61315535,-106.2138232,,,"$123,000,000.00",FOR SALE,1
+RGAZ,Rockefeller Group,"13290 W Sweetwater Ave, Surprise, Arizona",Surprise, AZ,33.60253472,-112.3461674,,GardaWorld Federal Services,"$383,400,000.00",PAUSED,1
+PCCPPA,PCCP,"3501 Mountain Road, Hamburg, Pennsylvania",Hamburg, PA,40.52681525,-76.09974842,,,"$87,402,500.00",FOR SALE,1
+BIGTRPAPA,BIGTRPA 001 LLC,"50 Rausch Creek Road, Tremont, Pennsylvania",Tremont, PA,40.61649306,-76.41680167,,,"$119,500,000.00",FOR SALE,1
+OIGTX,Oakmont Industrial Group,"542 SE Loop 410, San Antonio, Texas",San Antonio, TX,29.41738532,-98.38833881,,GardaWorld Federal Services,"$127,900,000.00",CONVERSION IN PROGRESS,1
+PNKSLGA,PNK S1 LLC,"1365 E Hightower Trail, Social Circle, Georgia",Social Circle, GA,33.64921956,-83.69073809,,,"$129,000,000.00",FOR SALE,1
+CPCCMI,7525 Cogswell Propco LLC/Crestlight Capital,"7525 Cogswell St, Romulus, Michigan",Romulus, MI,42.24912744,-83.41366597,,,"$34,700,000.00",FOR SALE,1
+CRPAIOOGA,CRP/AI Oakwood Owner LLC,"3613 Atlanta Highway, Flowery Branch, Georgia",Flowery Branch, GA,34.2150081,-83.87415327,,,"$68,000,000.00",FOR SALE,1
+RREEFCPIFUT,RREEF CPIF LLC,"6020 W 300 S, Salt Lake City, Utah",Salt Lake City, UT,40.76347489,-112.0360851,,,"$145,440,000.00",FOR SALE,1
